@@ -44,13 +44,13 @@ Applied OWASP and PTES guidance in labs and OCSP coursework; wrote assessment re
 
 ## Featured Projects
 
-**[StaticGuard](https://github.com/aravind98jayan/StaticGuard)**
-A Python tool I built for static malware triage. It analyses suspicious files without executing them and gives a risk score and verdict for each file.
-- Heuristic risk scoring based on multiple file parameters
-- Watch-folder mode that continuously monitors a directory once started
-- Desktop notification when a critical file is detected
-- Supports multiple file types, with more being added
-- Lightweight terminal tool with a minimal footprint
+**[Ryzage](https://github.com/aravind98jayan/Ryzage)**
+The successor to StaticGuard: a local-first static malware triage interactive tool for Windows and Linux. It reads suspicious files without executing them and combines PE analysis, entropy, strings and IOCs, YARA and optional VirusTotal lookups into one explainable 0–100 risk score, with a PySide6 desktop dashboard and a CLI.
+- Combines PE structure, entropy, strings/IOCs, YARA and MITRE ATT&CK mapping into one scored report
+- Explains each finding with evidence and a plain-language "Explain this" view
+- Includes a PySide6 dashboard with folder watching, scan history, quarantine and JSON/CSV/HTML export
+- Optional VirusTotal hash lookup that never uploads the file itself
+- CLI and watch-folder mode with JSON/CSV output and CI-friendly exit codes
 
 **[Slatewire](https://github.com/aravind98jayan/slatewire)**
 A local-first Windows desktop app that brings cybersecurity news from global sources into one dashboard. It sorts and enriches stories to help users track emerging threats, with optional AI-generated briefs.
@@ -60,10 +60,19 @@ A local-first Windows desktop app that brings cybersecurity news from global sou
 - Provides full-text search, filters, saved presets, and a local archive for notes and reviewed stories
 - Offers optional Gemini-powered briefs and daily digests, plus custom feeds, notifications, and Markdown, CSV, or JSON export
 
+**[StaticGuard](https://github.com/aravind98jayan/StaticGuard)**
+A Python tool I built for static malware triage. It analyses suspicious files without executing them and gives a risk score and verdict for each file.
+- Heuristic risk scoring based on multiple file parameters
+- Watch-folder mode that continuously monitors a directory once started
+- Desktop notification when a critical file is detected
+- Supports multiple file types, with more being added
+- Lightweight terminal tool with a minimal footprint
+
+
+
 ## In Progress
 
-- **Ryzage** - interactive app version of StaticGuard with more features - Testing phase
-- **Thaalamm** - a PCAP analyzer that identifies recurring beaconing patterns in network traffic - Prototype
+- **Thaalamm** - a PCAP analyzer that identifies recurring beaconing patterns in network traffic - In development
 - **LogViz Suite** - personal SIEM-style tool for log collection and analysis, for single or multiple users - In development
 - **PhishLens** - flags phishing and suspicious emails based on multiple parameters - In development
 
