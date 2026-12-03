@@ -45,7 +45,7 @@ Applied OWASP and PTES guidance in labs and OCSP coursework; wrote assessment re
 ## Featured Projects
 
 **[Ryzage](https://github.com/aravind98jayan/Ryzage)**
-The successor to StaticGuard: a local-first static malware triage interactive tool for Windows and Linux. It reads suspicious files without executing them and combines PE analysis, entropy, strings and IOCs, YARA and optional VirusTotal lookups into one explainable 0–100 risk score, with a PySide6 desktop dashboard and a CLI.
+The successor to StaticGuard: a local-first static malware triage tool for Windows and Linux. It reads suspicious files without executing them and combines PE analysis, entropy, strings and IOCs, YARA and optional VirusTotal lookups into one explainable 0–100 risk score, with a PySide6 desktop dashboard and a CLI.
 - Combines PE structure, entropy, strings/IOCs, YARA and MITRE ATT&CK mapping into one scored report
 - Explains each finding with evidence and a plain-language "Explain this" view
 - Includes a PySide6 dashboard with folder watching, scan history, quarantine and JSON/CSV/HTML export
